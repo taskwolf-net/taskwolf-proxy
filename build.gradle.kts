@@ -2,7 +2,7 @@ plugins {
   id("java")
   id("maven-publish")
   id("io.freefair.lombok") version "9.8.3"
-  id("org.springframework.boot") version "4.2.0"
+  id("org.springframework.boot") version "4.2.1"
 }
 
 group = "net.taskwolf"
@@ -40,12 +40,12 @@ dependencies {
 
   implementation("com.datastax.oss:java-driver-core:4.17.0")
 
-  implementation("org.json:json:20260814")
+  implementation("org.json:json:20261213")
   implementation("commons-io:commons-io:2.22.0")
 
-  implementation("io.netty:netty-all:4.2.21.Final")
+  implementation("io.netty:netty-all:4.2.22.Final")
 
-  implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  implementation("org.springframework.boot:spring-boot-starter-web:4.2.1")
 
   implementation("io.jsonwebtoken:jjwt:0.13.0")
 
